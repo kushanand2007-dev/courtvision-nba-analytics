@@ -1,0 +1,12 @@
+[
+ {"code":"BOS","name":"Boston Celtics","rating":91,"wins":61,"losses":21,"conference":"East"},
+ {"code":"OKC","name":"Oklahoma City Thunder","rating":94,"wins":68,"losses":14,"conference":"West"},
+ {"code":"DEN","name":"Denver Nuggets","rating":88,"wins":50,"losses":32,"conference":"West"},
+ {"code":"NYK","name":"New York Knicks","rating":87,"wins":51,"losses":31,"conference":"East"},
+ {"code":"CLE","name":"Cleveland Cavaliers","rating":89,"wins":64,"losses":18,"conference":"East"},
+ {"code":"MIN","name":"Minnesota Timberwolves","rating":86,"wins":49,"losses":33,"conference":"West"},
+ {"code":"GSW","name":"Golden State Warriors","rating":82,"wins":48,"losses":34,"conference":"West"},
+ {"code":"MIL","name":"Milwaukee Bucks","rating":84,"wins":48,"losses":34,"conference":"East"},
+ {"code":"LAL","name":"Los Angeles Lakers","rating":83,"wins":50,"losses":32,"conference":"West"},
+ {"code":"HOU","name":"Houston Rockets","rating":85,"wins":52,"losses":30,"conference":"West"}
+]
