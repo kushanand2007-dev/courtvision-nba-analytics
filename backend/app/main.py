@@ -101,7 +101,7 @@ def _fetch_live_players():
             "fallback": False,
             "warning": None,
         }
-        except Exception as exc:
+    except Exception as exc:
         print(f"NBA PLAYER API ERROR: {type(exc).__name__}: {exc}")
 
         return {
@@ -151,7 +151,7 @@ def _fetch_live_teams():
             "fallback": False,
             "warning": None,
         }
-        except Exception as exc:
+    except Exception as exc:
         print(f"NBA TEAM API ERROR: {type(exc).__name__}: {exc}")
 
         return {
