@@ -101,14 +101,15 @@ def _fetch_live_players():
             "fallback": False,
             "warning": None,
         }
-    except Exception as exc:
-        # Keep the app usable if stats.nba.com throttles or blocks a request.
+        except Exception as exc:
+        print(f"NBA PLAYER API ERROR: {type(exc).__name__}: {exc}")
+
         return {
             "items": SAMPLE_PLAYERS,
             "source": "Bundled sample dataset (NBA Stats request unavailable)",
             "season": season,
             "fallback": True,
-            "warning": f"Could not retrieve live player stats: {exc.__class__.__name__}. Sample data is being shown.",
+            "warning": f"Could not retrieve live player stats: {type(exc).__name__}: {exc}",
         }
 
 
@@ -150,13 +151,15 @@ def _fetch_live_teams():
             "fallback": False,
             "warning": None,
         }
-    except Exception as exc:
+        except Exception as exc:
+        print(f"NBA TEAM API ERROR: {type(exc).__name__}: {exc}")
+
         return {
             "items": SAMPLE_TEAMS,
             "source": "Bundled sample dataset (NBA Stats request unavailable)",
             "season": season,
             "fallback": True,
-            "warning": f"Could not retrieve live team stats: {exc.__class__.__name__}. Sample ratings are being shown.",
+            "warning": f"Could not retrieve live team stats: {type(exc).__name__}: {exc}",
         }
 
 
